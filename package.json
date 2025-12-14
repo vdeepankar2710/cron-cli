@@ -1,0 +1,19 @@
+{
+  "name": "cli-cron",
+  "version": "1.0.0",
+  "description": "cron parser",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "conf": "^15.0.2"
+  },
+  "bin": {
+    "mycli": "./index.js"
+  }
+}
